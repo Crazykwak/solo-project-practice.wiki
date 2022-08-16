@@ -1,1 +1,1 @@
-DB 테이블
+![image](https://user-images.githubusercontent.com/90305019/184861345-4af86ad8-22de-48ee-8cdc-4576c516fe67.png)
